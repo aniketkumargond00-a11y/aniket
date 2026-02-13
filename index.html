@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aniket - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Aniket</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <!-- Mobile Menu Toggle (hamburger icon) -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <!-- Welcome introduction with call-to-action button -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm Aniket</h1>
+            <p class="hero-subtitle">Electronics & Communication Engineering Student at NIT Patna</p>
+            <p class="hero-description">Passionate about coding and technology. Currently exploring web development and VLSI design.</p>
+            <a href="#contact" class="hero-btn">Get in Touch</a>
+        </div>
+        <div class="hero-animation">
+            <div class="floating-box"></div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <!-- Personal introduction and background -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a student at NIT Patna pursuing Electronics and Communication Engineering with a specialization in VLSI Design. 
+                        I'm enthusiastic about learning new technologies and building meaningful projects.
+                    </p>
+                    <p>
+                        My academic journey has equipped me with strong problem-solving skills and a passion for taking on new challenges. 
+                        I believe in continuous learning and growth.
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label">College:</span>
+                            <span class="info-value">NIT Patna</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Roll Number:</span>
+                            <span class="info-value">2512050</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Branch:</span>
+                            <span class="info-value">Electronics & Communication (ECE-VLSI)</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">aniketkumargond00gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <svg width="200" height="200" viewBox="0 0 200 200" fill="none">
+                            <circle cx="100" cy="75" r="35" stroke="#6366f1" stroke-width="2"/>
+                            <path d="M 60 130 Q 100 160 140 130" stroke="#6366f1" stroke-width="2" fill="none"/>
+                            <path d="M 70 120 L 70 150" stroke="#6366f1" stroke-width="2"/>
+                            <path d="M 130 120 L 130 150" stroke="#6366f1" stroke-width="2"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <!-- Grid layout showing technical expertise -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <!-- Each skill is displayed in a modern card -->
+                <div class="skill-card">
+                    <div class="skill-icon">👨‍💻</div>
+                    <h3 class="skill-name">Programming</h3>
+                    <p class="skill-description">C Programming</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3 class="skill-name">Web Development</h3>
+                    <p class="skill-description">HTML, CSS, JavaScript</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🔌</div>
+                    <h3 class="skill-name">Electronics</h3>
+                    <p class="skill-description">Circuit Design & Analysis</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📊</div>
+                    <h3 class="skill-name">Problem Solving</h3>
+                    <p class="skill-description">Algorithm & Data Structures</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <!-- Call to action with links to social profiles -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="contact-description">Feel free to reach out! I'm always interested in hearing about new opportunities and projects.</p>
+            <div class="contact-links">
+                <a href="mailto:aniketkumargond00gmail.com" class="contact-btn email-btn">
+                    <span class="btn-icon">✉️</span>
+                    Send Email
+                </a>
+                <a href="https://github.com/aniketkumargond00-a11y" target="_blank" class="contact-btn github-btn">
+                    <span class="btn-icon">🐙</span>
+                    GitHub
+                </a>
+                <a href="https://linkedin.com/in/aniketkumar" target="_blank" class="contact-btn linkedin-btn">
+                    <span class="btn-icon">💼</span>
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Copyright and final navigation -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Aniket. All rights reserved.</p>
+            <p class="footer-text">Built with HTML, CSS & JavaScript | Deployed on Vercel</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
